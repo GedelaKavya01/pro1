@@ -1,0 +1,58 @@
+body {
+    background-color: #111;
+    color: #FFD700;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+form {
+    background-color: #1c1c1c;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px; /* Fixed width for both forms */
+    margin: 10px auto; /* Centers them and adds space between */
+    text-align: left;
+    display: block; /* Makes forms stack vertically */
+}
+
+label {
+    font-weight: bold;
+    color: white;
+    display: block;
+    margin-top: 10px;
+}
+
+input[type="text"], input[type="date"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    background-color: #333;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Style for Update Task button */
+form:first-of-type button {
+    background-color: #FFD700;
+    color: black;
+}
+
+/* Style for Delete Task button */
+form:last-of-type button {
+    background-color: red;
+    color: white;
+}
